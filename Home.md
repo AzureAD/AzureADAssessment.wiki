@@ -1,1 +1,1 @@
-Welcome to the AzureADAssessment wiki!
+https://github.com/AzureAD/AzureADAssessment/blob/master/docs/assessment-guide.md
