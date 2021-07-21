@@ -3,6 +3,8 @@
 The audience for this page is the Microsoft employee or partner who is carrying out an assessment for a customer. If you are a customer and have been asked to run the data collection commands please see [Run Data Collection](https://github.com/AzureAD/AzureADAssessment#run-the-data-collection)
 
 ---
+# Engagement Kick-Off
+- Schedule a 30 min kick-off meeting with the customer and walk them through the [Azure AD Configuration Assessment - Customer Overview]
 
 # Introduction
 
@@ -28,7 +30,7 @@ Customer Team Actors:
 # Pre-Interview Checklist
 
 ## Individual Assessment
-
+(https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Customer-Overview.pptx) deck. 
 - Create a collaboration space to share files with the customer. This can be a shared Teams or SharePoint library.
 - **Share this link with your customer** [https://aka.ms/AzureADAssessmentGuide](https://aka.ms/AzureADAssessmentGuide). Ask them to follow the instructions in the &#39;Run the Data Collection&#39; section and share the zip files with you over Teams/SharePoint.
   - This step is a pre-requisite for the customer to do ahead of time. The scripts can take a few hours to run on large tenants.
