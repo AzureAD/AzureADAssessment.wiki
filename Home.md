@@ -11,9 +11,10 @@ The audience for this page is the Microsoft employee or partner who is carrying 
 
 This guide contains all the verifications to perform with customers to perform a comprehensive review of their cloud identity configuration and infrastructure.
 
-- The **Checklist** contains the tasks that both the Engagement Driver and the customer need to do ahead of the interview.
-- The **Administration Portals Walkthrough** provides a guided walkthrough of the administration portals, alongside some questions to be asked as the customer navigates through the configuration.
-- The **Interview Questions** provides specific questions to ask the customer that were not captured in the administration portal walkthrough section. These questions are broken down by different Identity and Access Management (IAM) areas, and specific checks.
+- The **Checklists** in this page contain the tasks that both the Engagement Driver and the customer need to do ahead of the interview.
+- The [Interview Survey Spreadsheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Survey.xlsx) has two tabs that need to be filled in with the customer.
+   - **Guided Walkthrough** of the administration portals, alongside some questions to be asked as the customer navigates through the configuration.
+   - **Interview Questions** provides specific questions to ask the customer that were not captured in the administration portal walkthrough section. These questions are broken down by different Identity and Access Management (IAM) areas, and specific checks.
 
 ## Catalog of Actors
 
