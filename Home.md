@@ -12,7 +12,7 @@ The audience for this page is the Microsoft employee or partner who is carrying 
 This guide contains all the verifications to perform with customers to perform a comprehensive review of their cloud identity configuration and infrastructure.
 
 - The **Checklists** in this page contain the tasks that both the Engagement Driver and the customer need to do ahead of the interview.
-- The [Interview Survey Spreadsheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Survey.xlsx) has two tabs that need to be filled in with the customer.
+- The [Assessment Interview Worksheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Interview.xlsx) has two tabs that need to be filled in with the customer.
    - **Guided Walkthrough** of the administration portals, alongside some questions to be asked as the customer navigates through the configuration.
    - **Interview Questions** provides specific questions to ask the customer that were not captured in the administration portal walkthrough section. These questions are broken down by different Identity and Access Management (IAM) areas, and specific checks.
 
@@ -55,7 +55,8 @@ Complete-AADAssessmentReports `
 
 # Interview
 
-- Set up a 1-2 hour call with the customer and complete the [AzureADAssessment Survey](https://github.com/AzureAD/AzureADAssessment/blob/master/assets/AzureADAssessment-Survey.xlsx) worksheet.
+- Set up a 1-2 hour call with the customer and complete the [AzureADAssessment Interview Worksheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Interview.xlsx).
+- Remember to answer the questions in the second tab.
 
 # Post-Interview
 
@@ -84,7 +85,7 @@ On completion of the interview, you will have the required information to write 
 - Open these three files that were created in the previous steps.
   - AzureADAssessment.pbix
   - AzureADAssessment-ConditionalAccess.pbix
-  - AzureADAssessment-Survey.xlsx
+  - AzureADAssessment-Interview.xlsx
 - Download the [AzureADAssessment-ReportOut](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx) PowerPoint file and use it as a template to document the final report for the customer.
 - Using the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/blob/master/docs/reference.md) as a guide, review each Recommendation/Check and compare with the customer's configuration.
   - If the customer's configuration is not in-line with a recommendation, add it to the ReportOut PowerPoint document with the appropriate priority.
