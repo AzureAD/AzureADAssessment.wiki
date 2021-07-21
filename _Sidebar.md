@@ -1,6 +1,6 @@
 Home
 * [Assessment Guide](https://github.com/AzureAD/AzureADAssessment/wiki)
-* [Customer Overview Deck)[https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Customer-Overview.pptx]
+* [Customer Overview Deck)(https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Customer-Overview.pptx)
 
 Assessment Checks
 * [Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference)
