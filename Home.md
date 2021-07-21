@@ -87,6 +87,6 @@ On completion of the interview, you will have the required information to write 
   - AzureADAssessment-ConditionalAccess.pbix
   - AzureADAssessment-Interview.xlsx
 - Download the [AzureADAssessment-ReportOut](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx) PowerPoint file and use it as a template to document the final report for the customer.
-- Using the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/blob/master/docs/reference.md) as a guide, review each Recommendation/Check and compare with the customer's configuration.
+- Using the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference) as a guide, review each Recommendation/Check and compare with the customer's configuration.
   - If the customer's configuration is not in-line with a recommendation, add it to the ReportOut PowerPoint document with the appropriate priority.
   - When adding a recommendation remember to link back to the appropriate section in the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference) (tip: hovering over a heading will display a link icon that you can right-click and copy).
