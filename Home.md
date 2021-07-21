@@ -1,6 +1,6 @@
 # Azure AD Assessment Guide
 
-The audience for this page is the Microsoft employee or partner who is carrying out an assessment for a customer. If you are a customer and have been asked to run the data collection commands please see [Run Data Collection](https://github.com/AzureAD/AzureADAssessment#run-the-data-collection)
+The audience for this page is the Microsoft employee or partner who is carrying out an assessment for a customer. If you are a customer and have been asked to run the data collection commands please see [Run Data Collection](https://github.com/AzureAD/AzureADAssessment#install-from-the-powershell-gallery)
 
 ---
 # Engagement Kick-Off
