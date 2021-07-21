@@ -1,3 +1,6 @@
+Home
+* [Assessment Guide](https://github.com/AzureAD/AzureADAssessment/wiki)
+
 Assessment Checks
 * [Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference)
 
