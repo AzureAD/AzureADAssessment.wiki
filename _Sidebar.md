@@ -6,5 +6,5 @@ Assessment Checks
 * [Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference)
 
 Templates
-* [Interview Survey Spreadsheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Survey.xlsx)
+* [Assessment Interview Worksheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Interview.xlsx)
 * [Report Out PowerPoint Template](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx)
