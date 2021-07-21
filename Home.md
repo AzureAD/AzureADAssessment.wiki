@@ -46,7 +46,7 @@ Complete-AADAssessmentReports `
 ```
 
 - Open the two Power BI template files located in the **OutputDirectory**. They will automatically collect the data from the customer&#39;s data files to populate the Power BI data model.
-  - AzureADAssessment-PowerShell.pbit
+  - AzureADAssessment.pbit
   - AzureADAssessment-ConditionalAccess.pbit
 - Click the **Save** button in Power BI to save the pbix files in preparation for writing the final report and sharing with the customer.
 
@@ -79,7 +79,7 @@ If customer provided ADFS data follow the instructions to generate the ADFS to A
 On completion of the interview, you will have the required information to write the final report for the customer.
 
 - Open these three files that were created in the previous steps.
-  - AzureADAssessment-PowerShell.pbix
+  - AzureADAssessment.pbix
   - AzureADAssessment-ConditionalAccess.pbix
   - AzureADAssessment-Survey.xlsx
 - Download the [AzureADAssessment-ReportOut](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx) PowerPoint file and use it as a template to document the final report for the customer.
