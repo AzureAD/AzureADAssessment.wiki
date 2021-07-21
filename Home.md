@@ -1,5 +1,7 @@
 # Azure AD Assessment Guide
+The audience for this guide is the Microsoft employee or partner who is carrying out an assessment for a customer. If you are a customer and have been asked to run the data collection commands please see [Run Data Collection](https://github.com/AzureAD/AzureADAssessment#run-the-data-collection)
 ---
+
 # Introduction
 
 This guide contains all the verifications to perform with customers to perform a comprehensive review of their cloud identity configuration and infrastructure.
@@ -81,4 +83,4 @@ On completion of the interview, you will have the required information to write 
 - Download the [AzureADAssessment-ReportOut](https://github.com/merill/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx) PowerPoint file and use it as a template to document the final report for the customer.
 - Using the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/blob/master/docs/reference.md) as a guide, review each Recommendation/Check and compare with the customer's configuration.
   - If the customer's configuration is not in-line with a recommendation, add it to the ReportOut PowerPoint document with the appropriate priority.
-  - When adding a recommendation remember to link back to the appropriate section in the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/blob/master/docs/reference.md) (tip: hovering over a heading will display a link icon that you can right-click and copy).
+  - When adding a recommendation remember to link back to the appropriate section in the [Azure AD Configuration Assessment Reference](https://github.com/AzureAD/AzureADAssessment/wiki/Assessment-Reference) (tip: hovering over a heading will display a link icon that you can right-click and copy).
