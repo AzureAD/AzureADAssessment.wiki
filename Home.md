@@ -1,1 +1,0 @@
-https://github.com/AzureAD/AzureADAssessment/blob/master/docs/assessment-guide.md
