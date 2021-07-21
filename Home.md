@@ -4,7 +4,8 @@ The audience for this page is the Microsoft employee or partner who is carrying 
 
 ---
 # Engagement Kick-Off
-- Schedule a 30 min kick-off meeting with the customer and walk them through the [Azure AD Configuration Assessment - Customer Overview]
+- Schedule a 30 min kick-off meeting with the customer and walk them through the [Azure AD Configuration Assessment - Customer Overview](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Customer-Overview.pptx) deck.
+- This deck will allow you to set customer expectations on the goals of the engagement and provide an overview of the different stages of the assessment and the deliverables.
 
 # Introduction
 
@@ -30,7 +31,6 @@ Customer Team Actors:
 # Pre-Interview Checklist
 
 ## Individual Assessment
-(https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Customer-Overview.pptx) deck. 
 - Create a collaboration space to share files with the customer. This can be a shared Teams or SharePoint library.
 - **Share this link with your customer** [https://aka.ms/AzureADAssessmentGuide](https://aka.ms/AzureADAssessmentGuide). Ask them to follow the instructions in the &#39;Run the Data Collection&#39; section and share the zip files with you over Teams/SharePoint.
   - This step is a pre-requisite for the customer to do ahead of time. The scripts can take a few hours to run on large tenants.
