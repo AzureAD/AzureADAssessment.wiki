@@ -1,0 +1,2 @@
+[Interview Survey Spreadsheet](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-Survey.xlsx)
+[Report Out PowerPoint Template](https://github.com/AzureAD/AzureADAssessment/raw/master/assets/AzureADAssessment-ReportOut.pptx)
