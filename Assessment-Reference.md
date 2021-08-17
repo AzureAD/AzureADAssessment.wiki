@@ -383,19 +383,10 @@ Managing passwords securely is of the most critical part of the identity system,
 | --- | --- | --- |
 | … **no mechanism to protect against weak passwords** | … deploy Azure AD SSPR and password protection | P1 |
 | … **no mechanism to detect leaked passwords** | … deploy password hash sync (PHS) to gain insights | P1 |
-| … **password policy uses complexity-based rules:**
-- **Length**
-- **Multiple Character Sets**
-- **Expiration**
- | …reconsider in favor of Microsoft Recommended Practices and switch to password that are not easy to guess, to either not expire or a long expiration period | P2 |
-|
- |
- |
- |
+| … **password policy uses complexity-based rules:**<br>- **Length**<br>- **Multiple Character Sets**<br>- **Expiration** | …reconsider in favor of Microsoft Recommended Practices and switch to password that are not easy to guess, to either not expire or a long expiration period | P2 |
 | … **no MFA registration of users at scale** | … register all users for MFA, so it can be used as a mechanism to authenticate in addition to just passsords | P2 |
 | … **no revocation of passwords based on user risk and the customer has P2 licenses** | … deploy Identity Protection User Risk Policies | P2 |
-| … **no smart lockout mechanism to protect malicious authentication from bad actors coming from identified IP addresses** | … deploy cloud managed authentication with either password hash sync (PHS) or pass-through authentication (PTA).
- | P2 |
+| … **no smart lockout mechanism to protect malicious authentication from bad actors coming from identified IP addresses** | … deploy cloud managed authentication with either password hash sync (PHS) or pass-through authentication (PTA). | P2 |
 | … **customer has AD FS and it is not feasible to move to managed authentication and Extranet Soft Lockout is not deployed, or Smart Lockout is not deployed** | … deploy AD FS extranet soft lockout and / or Smart Lockout | P1 |
 
 #### Learn More
@@ -416,13 +407,14 @@ Passwords by themselves are not secure enough to prevent bad actors to get acces
 - Interview questions
  |
 | --- |
-| **If you find …** | We recommend … | With this suggested priority … |
+
+| **If you find …** | **We recommend …** | **With this suggested priority …** |
+| --- | --- | --- |
 | … **not all privileged accounts are registered and using MFA** | … enable MFA for all privileged accounts | P0 |
 | **..not all users are registered with MFA** | … Plan to register MFA to all users | P1 |
 | **...MFA is not part of authentication policies (e.g. Conditional Access, Per User MFA, IdP on prem MFA) at all** | … Protect user authentication with MFA using Conditional Access | P1 |
 | …**MFA is part of authentication policies using per-user MFA (old policies) or on-prem IDP rules** | … Upgrade authentication policies to use Conditional Access | P2 |
-| … **users are configured with only kind of MFA credentials** | … Register additional factors for users per guidance on https://aka.ms/resilientaad |
- |
+| … **users are configured with only kind of MFA credentials** | … Register additional factors for users per guidance on https://aka.ms/resilientaad | |
 
 #### Learn More
 
@@ -953,10 +945,7 @@ Having access to Sign In activity, Audits and Risk Events for Azure AD is crucia
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
-| … **No long term storage for Azure AD Logs is used** | Enable long term storage of Azure AD Logs by either:
-- Add to existing SIEM solution if there is one
-- Use Azure Monitor
- | P1 |
+| … **No long term storage for Azure AD Logs is used** | Enable long term storage of Azure AD Logs by either:<br>- Add to existing SIEM solution if there is one<br>- Use Azure Monitor | P1 |
 | … **Azure AD Logs are archived but not being used as part of incident response plans** | Incorporate Azure AD and O365 Log investigation in incident response plan | P1 |
 
 #### Learn More
@@ -1402,11 +1391,9 @@ Microsoft sends email communications to administrators to notify various changes
 
 | **Notification source** | **What is sent?** | **Where to check?** |
 | --- | --- | --- |
-| **Technical contact** | Sync Errors | Azure Portal – Properties Blade
- |
+| **Technical contact** | Sync Errors | Azure Portal – Properties Blade |
 | **Office 365 Message Center** | Incident and degradation notices of Identity Services and O365 backend services | Office Portal |
-| **Identity Protection Weekly Digest** | Identity Protection Digest
- | Azure AD Identity Protection Blade |
+| **Identity Protection Weekly Digest** | Identity Protection Digest | Azure AD Identity Protection Blade |
 | **Azure AD Connect Health** | Alert notifications | Azure Portal - Azure AD Connect Health Blade |
 | **Enterprise Applications Notifications** | Notifications when certificates are about to expire and provisioning errrors | Azure Portal – Enterprise Application Blade(Each application has its own email address setting) |
 
