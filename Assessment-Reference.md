@@ -71,8 +71,10 @@ Operationalize process per the suggestions in the table below:
 
 ## On-premises Identity Provisioning
 
-### Check: Patterns of Sync Issues
+### Check: Patterns of Sync Issues 
 
+**Note:** Applicable to assessments performed by Microsoft Identity team  
+ 
 #### Why is this important?
 
 It is strongly recommended to have a good baseline and understanding of the issues in the on-premises forests that result in synchronization issues to the cloud. While automated tools such as IdFix and Azure AD Connect Health tend to generate high volume of false positives, some of the findings are going to be impactful and cause support incidents.
@@ -274,6 +276,8 @@ Automated Provisioning to Applications is the best way to create a consistent pr
 - [Automated SaaS app user provisioning in Azure AD | Microsoft Docs](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/user-provisioning)
 
 ### Check: Azure AD Connect Delta Sync Cycle Baseline
+
+**Note:** Applicable to assessments performed by Microsoft Identity team
 
 #### Why is this important?
 
@@ -1219,6 +1223,8 @@ Operationalize process per the suggestions in the table below:
 
 ### Check: Recent versions of On-Premises Components
 
+**Note:** Applicable to assessments performed by Microsoft Identity team
+
 #### Why is this important?
 
 Having recent versions of on-premises components provides the customer all the latest security updates, performance improvements as well as functionality that could help to further simplify the environment. Components reviewed:
@@ -1253,6 +1259,8 @@ Most components have an auto-update setting which will automate the upgrade proc
 - [Required Updates for Active Directory Federation Services (AD FS) | Microsoft Docs](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/updates-for-active-directory-federation-services-ad-fs)
 
 ### Check: Azure AD Connect Health Alert Baseline
+
+**Note:** Applicable to assessments performed by Microsoft Identity team
 
 #### Why is this important?
 
