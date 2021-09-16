@@ -38,7 +38,7 @@ Customer Team Actors:
 - **Create a local folder** to store the assessments (Eg. &quot;C:\AzureADAssessment\Woodgrove&quot;) and copy the zip file(s) from the customer.
 - Install/Update the AzureADAssessment module on your laptop to the latest version. Eg.
 ```powershell
-Install-Module AzureADAssessment-Force -AcceptLicense
+Install-Module AzureADAssessment -Force -AcceptLicense
 ```
 
 - Run the **Complete-AADAssessmentReports** command to complete the generation of the assessment reports. Eg.
