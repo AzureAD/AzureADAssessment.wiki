@@ -40,10 +40,8 @@ Managing Azure AD requires the continuous execution of key operational tasks and
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -81,16 +79,12 @@ It is strongly recommended to have a good baseline and understanding of the issu
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;AADCH – Alerts&quot;, &quot;Sync Performance&quot;, and &quot;Sync – Object Count&quot;
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
 | **...sync errors lingering for more than 100 days** | ..cleanup of objects in errors, since those objects might not even be relevant | P3 |
-
-####
 
 #### Learn More
 
@@ -155,11 +149,9 @@ Typical patterns of misuse of custom rule include:
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Azure AD Config Documenter Output
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -204,11 +196,9 @@ Some guidelines to define service plans to users:
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;Licenses&quot;
 - Admin Portal Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -233,11 +223,9 @@ The &quot;All users&quot; group contains both Members and Guests, and resource o
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;Group Settings&quot;
 - Admin Portal Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -256,10 +244,8 @@ Automated Provisioning to Applications is the best way to create a consistent pr
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -285,10 +271,8 @@ It is important to understand the volume of changes in the customer&#39;s organi
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;AADCH – Alerts&quot;, &quot;Sync Performance&quot;, and &quot;Sync – Object Count&quot;
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -314,10 +298,8 @@ Managing Azure AD requires the continuous execution of key operational tasks and
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -356,10 +338,8 @@ Password Change/Reset is one of the biggest sources of volume and cost of help d
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -407,10 +387,8 @@ Passwords by themselves are not secure enough to prevent bad actors to get acces
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -437,10 +415,8 @@ It is possible to enable PHS, while keeping federation. This allows a fallback o
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -462,10 +438,8 @@ Azure AD scripts using PowerShell, or applications using Graph API require authe
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;App Keys&quot;
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -486,19 +460,13 @@ Federated Authentication with windows integrated authentication (WIA) or Seamles
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
 | **..customer is using cloud managed authentication with PHS or PTA but users need to type in their password when authenticating on-premises** | .. deploy seamless SSO | P1 |
 | … **customer is federated, and there are plans to migrate to cloud managed authentication** | … plan to deploy seamless SSO as part of the migration project | P2 |
-|
- |
- |
- |
 
 #### Learn More
 
@@ -519,10 +487,8 @@ Hybrid Azure AD joined can be enabled only to express conditional access policie
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -540,16 +506,12 @@ Hybrid Azure AD joined can be enabled only to express conditional access policie
 
 #### Why is this important?
 
-#### In Windows 10, Windows Hello for Business (WH4B) replaces passwords with strong two-factor authentication on PCs and mobile devices. This enables a more streamlined MFA experience for users, and reduces reliance on passwords
-
-####
+In Windows 10, Windows Hello for Business (WH4B) replaces passwords with strong two-factor authentication on PCs and mobile devices. This enables a more streamlined MFA experience for users, and reduces reliance on passwords
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -571,10 +533,8 @@ Providing a standardized single sign on mechanism to the entire enterprise is cr
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -596,10 +556,8 @@ Migrating single sign on configuration from AD FS to Azure AD enables additional
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Output of AD FS migration tool
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -621,11 +579,9 @@ Assigning users to applications is best mapped when using groups, because they a
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;App Assignments&quot;
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -650,10 +606,8 @@ Trusted networks enable the following scenarios:
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -675,10 +629,8 @@ Azure AD calculates risk for every sign in and every user. Using this risk as a 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -696,10 +648,8 @@ Microsoft Intune Application Management (MAM) provides the ability to push data 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -718,10 +668,8 @@ Conditional Access is an essential tool to enable the security posture of your o
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you DO NOT find this …** | **.. we recommend remediation with this priority** |
 | --- | --- |
@@ -789,10 +737,8 @@ Legacy Authentication protocols can&#39;t be protected with strong credentials, 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 ####
 
@@ -837,10 +783,8 @@ Users might be granting consent to malicious applications via phishing attack, o
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;Consent Grant&quot;
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -882,13 +826,11 @@ If the customer decides to turn this off, the Infosec and IAM teams must be invo
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;User Settings&quot; - &quot;Enterprise Applications&quot;
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;User Settings&quot; - &quot;External Collaboration&quot;
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;Group Settings&quot;
 - Admin Portal Interview Questions - screenshot sections above
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -913,12 +855,10 @@ Attackers come from different parts of the world. Manage this risk by blocking c
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Screenshots: &quot;Azure AD Portal&quot; – &quot;Security&quot; - &quot;Named Locations&quot;
 - Admin Portal Interview Questions
 - Interview Questions
- |
-| --- |
 
 ####
 
@@ -942,10 +882,8 @@ Having access to Sign In activity, Audits and Risk Events for Azure AD is crucia
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -973,10 +911,8 @@ Managing Azure AD requires the continuous execution of key operational tasks and
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1010,10 +946,8 @@ There are changes that require special considerations when testing, from simple 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1051,10 +985,8 @@ Sometimes user accumulate access to resources as they move throughout different 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1074,10 +1006,8 @@ It is crucial to keep access to external identities constrained only to resource
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1099,11 +1029,9 @@ Users with privileged roles tend to accumulate over time. It is important to cle
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab: &quot;Roles &amp; Notifications&quot;
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1135,10 +1063,8 @@ Organizations must provision emergency accounts to be prepared to manage Azure A
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1157,10 +1083,8 @@ The Azure EA portal allows to create azure subscriptions against a master Enterp
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1185,10 +1109,8 @@ Managing Azure AD requires the continuous execution of key operational tasks and
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1238,10 +1160,8 @@ Most components have an auto-update setting which will automate the upgrade proc
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;AADCH – Alerts&quot;
- |
-| --- |
 
 ####
 
@@ -1268,10 +1188,8 @@ Azure AD Connect Health must be deployed for monitoring and reporting of Azure A
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;AADCH – Alerts&quot;
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1292,10 +1210,8 @@ Some IAM services require agents on premises to enable hybrid scenarios. Example
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Output files generated by tasks 4 and 5
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1322,10 +1238,8 @@ Adopting best practices allows an optimal operation of on-premises agents.
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1349,11 +1263,9 @@ The Identity Secure Score provides a quantifiable measure of the security postur
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Screenshots: &quot;Security&quot; – &quot;Identity Security Score&quot;
 - Admin Portal Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1372,12 +1284,10 @@ Microsoft sends email communications to administrators to notify various changes
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Power BI: Tab &quot;Roles &amp; Notifications&quot;
 - Screenshots: &quot;Office Portal&quot; – &quot;Message Center Settings&quot;
 - Admin Portal Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1427,10 +1337,8 @@ ADFS 2016 and higher provide extranet smart lockout which will help to mitigate 
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Output file of Task 3: ADFSEnabledEndpoints.csv
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1453,10 +1361,8 @@ In a tiered privilege access model, core services that control enterprise identi
 
 #### Recommendations
 
-| **Where to find the data for this check?**
+**Where to find the data for this check?**
 - Interview Questions
- |
-| --- |
 
 | **If you find …** | **We recommend …** | **With this suggested priority …** |
 | --- | --- | --- |
@@ -1469,7 +1375,6 @@ In a tiered privilege access model, core services that control enterprise identi
 
 - [Securing Privileged Access Reference Material | Microsoft Docs](https://docs.microsoft.com/en-us/windows-server/identity/securing-privileged-access/securing-privileged-access-reference-material)
 
-![](RackMultipart20210714-4-9eusx2_html_2a32c2bc2658c81d.gif)46
 
 # Disclaimer
 
