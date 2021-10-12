@@ -31,6 +31,11 @@ Customer Team Actors:
 
 # Pre-Interview Checklist
 
+## Software Pre-Requisites for the Assessor's Desktop
+- [Install PowerShell 7.1](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.1#installing-from-the-microsoft-store)
+- [Install Power BI Desktop](https://powerbi.microsoft.com/en-us/desktop/)
+- Download [Azure AD Connect Config Documenter](https://github.com/Microsoft/AADConnectConfigDocumenter) to produce Azure AD Connect Sync Config report
+
 ## Individual Assessment
 - Create a collaboration space to share files with the customer. This can be a shared Teams or SharePoint library.
 - **Share this link with your customer** [https://aka.ms/AzureADAssessmentGuide](https://aka.ms/AzureADAssessmentGuide). Ask them to follow the instructions in the &#39;Run the Data Collection&#39; section and share the zip files with you over Teams/SharePoint.
