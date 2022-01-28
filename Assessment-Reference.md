@@ -685,15 +685,13 @@ Conditional Access is an essential tool to enable the security posture of your o
 | --- | --- | --- |
 | **Proper Exclusion Check** |
 | **Policies with No Users or Groups Excluded** | Excluding at least one group from every policy | P1 |
-| **Policies with Only Users Excluded** | Putting these users into a group and excluding the group instead | P3 |
-| **Policies with Both Users and Groups Excluded** | Adding the excluded users to one of the groups already being excluded OR creating a new group with the excluded users and excluding that group as well | P3 |
+| **Policies with Individual Non-BGA Users Excluded** | Putting these non-BGA users into a group and excluding the group instead | P3 |
+| **Policies with Only Groups Excluded** | Excluding at least two BGAs from every policy | P3 |
 | **Proper Inclusion Check** |
 | **Policies that Only Include Users** | Putting these users into a group and including this group instead | P3 |
 | **Policies that Include Both Users and Groups** | Adding the included users to one of the groups already being included OR creating a new group with the included users and including that group as well | P3 |
 | **Break Glass Hygiene Check** |
-| **Common Group Being Excluded from Policies AND Common User Being Excluded from Policies** | Making the common user being excluded part of one of the common groups that is being excluded | P3 |
-| **No Common Group Being Excluded from Policies, BUT Common User Being Excluded from Policies** | Putting the common user(s) being excluded into a group and excluding this group from every policy instead | P3 |
-| **No Common Group OR User being Excluded from Policies** | Creating a group that is excluded from every single CA policy | P1 |
+| **Less than two Break Glass Accounts** | Reviewing your policies to ensure that at least two common Global Admins are excluded from every CA policy | P1 |
 | **Block Legacy Authentication Check** |
 | **No Policies that Block Legacy Authentication** | Creating a CA Policy that blocks legacy authentication | P1 |
 | **Bad Practice Avoidance Check** |
