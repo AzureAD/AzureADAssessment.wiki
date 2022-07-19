@@ -38,9 +38,9 @@ Customer Team Actors:
 
 ## Individual Assessment
 - Create a collaboration space to share files with the customer. This can be a shared Teams or SharePoint library.
-- **Share this link with your customer** [https://aka.ms/AzureADAssessmentGuide](https://aka.ms/AzureADAssessmentGuide). Ask them to follow the instructions in the &#39;Run the Data Collection&#39; section and share the zip files with you over Teams/SharePoint.
+- **Share this link with your customer** [https://aka.ms/AzureADAssessmentGuide](https://aka.ms/AzureADAssessmentGuide). Ask them to follow the instructions in the &#39;Run the Data Collection&#39; section and share the generated file (`AzureADAssessmentData-<TenantDomain>.aad`) with you over Teams/SharePoint.
   - This step is a pre-requisite for the customer to do ahead of time. The scripts can take a few hours to run on large tenants.
-- **Create a local folder** to store the assessments (Eg. &quot;C:\AzureADAssessment\Woodgrove&quot;) and copy the zip file(s) from the customer.
+- **Create a local folder** to store the assessments (Eg. &quot;C:\AzureADAssessment\Woodgrove&quot;) and copy the .aad file(s) from the customer.
 - Install/Update the AzureADAssessment module on your laptop to the latest version. Eg.
 ```powershell
 Install-Module AzureADAssessment -Force -AcceptLicense
@@ -49,7 +49,7 @@ Install-Module AzureADAssessment -Force -AcceptLicense
 - Run the **Complete-AADAssessmentReports** command to complete the generation of the assessment reports. Eg.
 ```powershell
 Complete-AADAssessmentReports `
-  -Path C:\AzureADAssessment\Woodgrove\AzureADAssessmentData-woodgrove.onmicrosoft.com.zip `
+  -Path C:\AzureADAssessment\Woodgrove\AzureADAssessmentData-woodgrove.onmicrosoft.com.aad `
   -OutputDirectory C:\AzureADAssessment\Woodgrove\Report
 ```
 
